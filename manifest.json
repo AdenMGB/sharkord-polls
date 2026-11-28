@@ -1,0 +1,10 @@
+{
+  "id": "sharkord-polls",
+  "name": "Polls",
+  "version": "1.0.0",
+  "sdkVersion": 2,
+  "author": "AdenMGB",
+  "description": "Native-style channel polls with interactive vote buttons on plugin messages.",
+  "homepage": "https://github.com/AdenMGB/sharkord-polls",
+  "logo": "https://raw.githubusercontent.com/AdenMGB/sharkord-polls/main/assets/logo.webp"
+}
